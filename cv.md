@@ -12,7 +12,8 @@ redirect_from:
 ---
 ### Work Experience
 - **The Ottawa Hospital (TOH)**, Ottawa, Ontario
-  - Director, Analytics; July 2018 - present
+  - Chief Data & Analytics Officer; November 2026 - present
+  - Director, Analytics; July 2018 - November 2026
   - Manager, Analytics;  May 2015 – June 2018
 
 - **Ottawa Hospital Research Institute (OHRI)**, Ottawa, Ontario
