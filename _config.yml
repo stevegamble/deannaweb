@@ -9,7 +9,9 @@ title_separator: "!"
 name: &name "Deanna Rothwell"
 description: &description "Professional website of Deanna Rothwell, Director of Analytics at The Ottawa Hospital"
 
-remote_theme: academicpages/academicpages.github.io@131f92f42395beb045a5afdde8124ec34e6ad8bf
+# something in the next commit breaks the build
+# https://github.com/academicpages/academicpages.github.io/commit/de147e53b90d2bbeb9ab93e80d4c27c342062e70
+remote_theme: academicpages/academicpages.github.io@a962ac052faf0679e7ce551fdcb6ea1b968a8ea6
 site_theme: default # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
 
 plugins:
